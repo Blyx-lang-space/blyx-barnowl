@@ -6,6 +6,9 @@ Inspect a supplied audit export for sequence gaps, replays and clock reversals. 
 
 Sorting an export by timestamp can conceal a clock rollback. Audit receipt order and sequence continuity as separate signals. [OpenTelemetry, logs data model](https://opentelemetry.io/docs/specs/otel/logs/data-model/)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-barnowl](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-barnowl.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-barnowl)
+
 ## Editor extension
 
 Install **RahulChaube.blyx-barnowl** to run the worked example and use the framework’s function completions in a Blyx file. Open an empty `.blyx` file, enter `blyx-barnowl-demo`, then choose **Blyx: Run File**. [Editor downloads](https://www.blyx-lang.space/packages/barnowl#editor) · [Download the extension](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-barnowl-0.1.0.vsix) · [Starter with framework source](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-barnowl-starter-0.1.0.zip)
