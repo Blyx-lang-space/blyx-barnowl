@@ -1,0 +1,7 @@
+use batch;
+
+fn main() {
+    println!(barnowl_batch_header());
+    println!(barnowl_batch_record("40,42,42\t10,14,12"));
+    println!(barnowl_batch_record("1,2\t4,4"));
+}
